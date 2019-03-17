@@ -2,7 +2,7 @@ Everyone on the team should complete this exercise as soon as they have access t
 
 ## Instructions
 
-1. Set up the project: [Installation Instructions](https://github.com/twlevelup/watch_edition/wiki/Installation)
+1. Set up the project: [Setup Instructions](https://github.com/twlevelup/watch_edition/wiki/Development-Environment-Setup)
 2. Git pull to get the latest code ```git pull --rebase```read [this](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) if you're not sure what ```--rebase``` does
 3. In the `client/spec/pages/teamPage` folder, there will be a file called `teamPage.spec.js`.
 4. Add a test that checks for your name in the describe template tests. (The code should look similar to this)
@@ -23,8 +23,7 @@ Everyone on the team should complete this exercise as soon as they have access t
 
 ```
 5. Run  
-```./go pre-commit``` (OS X)  
-```npm -s run test``` (Windows)   
+```./go pre-commit```
 This will run the pre-commit checks - something should fail.
 6. Fix the failing test by adding your name and your pairs name to the team page in ```client/src/pages/teamPage/teamPage.hbs```
 7. Run the tests again ```./go test``` – everything should pass.
@@ -35,8 +34,7 @@ This will run the pre-commit checks - something should fail.
 2. Run ```git pull --rebase```
 3. Fix any merge conflicts
 4. Run
-```./go pre-commit``` (OS X)
-```npm -s run test``` (Windows)
+```./go pre-commit```
 5. Repeat steps 2-5 until all tests have passed and all conflicts have been resolved
 
 ## Push your code 
