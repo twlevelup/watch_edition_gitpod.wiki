@@ -10,11 +10,11 @@ _Note: Your trainers will provide you with the full URL for your project_
     `gitpod.io#https://github.com/twlevelup/syd-2019-s1-<teamname>`
     
     Optionally, you can download the _Gitpod_ chrome extension. This adds a link on your github repo that will 
-    autommatically take you to the development environment. No typing needed!!!
+    automatically take you to the development environment. No typing needed!!!
 
     This can be downloaded from [here](https://chrome.google.com/webstore/detail/gitpod-online-ide/dodmmooeoklaejobgleioelladacbeki)
 
-    Now when you go to your teams repo, you should see somthing like this 
+    Now when you go to your teams repo, you should see something like this 
     
     ![Alt Text](gitpod_ext.png)
 
@@ -22,6 +22,14 @@ _Note: Your trainers will provide you with the full URL for your project_
 3. Authorize _Typefox_ (the makers of gitpod), to access your github account. This allows them to 
 make commits on your behalf. 
 4. After this, there may be a small load time and you will be redirected to the online IDE.
+5. You'll need to wait a little longer while your dependencies install (something like this will appear at the bottom of the page. It's ok, you haven't been hacked).
+
+```gitpod /workspace/watch_edition_gitpod $ {
+> ./go install
+> }; HISTFILE=/workspace/.cmd-0 history -r
+It looks like this is your first time trying to run the app.
+Before you start, I need to set a few things up for you.
+```
 
 ### The IDE
 
@@ -30,10 +38,14 @@ make commits on your behalf.
 #### The Editor (the red sqaure)
 This is where you will write the actual code that controls the watch application 
 #### The Terminal (the blue square)
-This is where you can run commands that will test, compile and run you application. From a more technical perspective, 
-this is a `bash` terminal running in a docker enviorment. Test this out by running 
-`./go install`  
-This command will install all the dependencies for the project.  
+This is where you can run commands that will test, compile and run your application. From a more technical perspective, 
+this is a `bash` terminal running in a docker enviorment. 
+Test this out by running 
+`./go start`  
+You will notice a blue bar at the top of your screen, like this:
+![Alt text](clickPort.png?raw=true "Title")
+Click on "Open Browser" and you should see the Watch App ✨✨
+
 You will get more familiar with the terminal as you progress through the tutorials and have more some hands on experience
 
 ### The Project Explorer (the purple square)

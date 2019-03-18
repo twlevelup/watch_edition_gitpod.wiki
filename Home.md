@@ -1,7 +1,7 @@
 **Welcome to the watch_edition wiki!**
 
 Here's how to get started:
-1. Check you have everything [setup](./Development-Environment-Setup). 
+1. Access the development environment [setup](./Development-Environment-Setup). 
 2. Make your [first commit](./Tutorial-1:-Your-first-commit). 
 3. Create your [first page](./Tutorial-2:-Creating-your-first-page). 
 4. Create your [first notification](./Tutorial-3:-Notifications).

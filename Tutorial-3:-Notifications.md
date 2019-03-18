@@ -208,7 +208,7 @@ Hmm...🤔🤔 it's not that cute. something is missing!!
 ### Adding an Image
 There is only one person who can save us now...
 
-![](https://www.photospng.com/uploads/pusheen-on-the-phone-graphic.png)
+![](https://media1.tenor.com/images/0ee142da4ea67bd595a673decbabb5d5/tenor.gif?itemid=11823728)
  
   **^ ^ ^ PUSHEEN ^ ^ ^**
 
