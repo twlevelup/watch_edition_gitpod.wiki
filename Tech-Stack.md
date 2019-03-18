@@ -15,3 +15,4 @@ These are the infrastructure tools used to automate various tasks in your develo
 
 - [webpack](https://webpack.js.org/) - Module bundler
 - [CircleCI](https://circleci.com/) - Continuous Integration and Delivery
+- [Gitpod](https://www.gitpod.io/) - Web IDE
