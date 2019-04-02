@@ -3,9 +3,10 @@ Everyone on the team should complete this exercise as soon as they have access t
 ## Instructions
 
 1. Check you have access to the repo via gitpod: [Setup Instructions](https://github.com/twlevelup/watch_edition_gitpod/wiki/Development-Environment-Setup)
-2. Git pull to get the latest code ```git pull --rebase```read [this](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) if you're not sure what ```--rebase``` does
-3. In the `/client/src/js/pages/teamPage` folder, there will be a file called `teamPage.spec.js`.
-4. Add a test that checks for your name in the describe template tests. (The code should look similar to this)
+2. Stash your work before you pull down new changes git stash
+3. Git pull to get the latest code ```git pull --rebase```read [this](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) if you're not sure what ```--rebase``` does
+4. In the `/client/src/js/pages/teamPage` folder, there will be a file called `teamPage.spec.js`.
+5. Add a test that checks for your name in the describe template tests. (The code should look similar to this)
 ```javascript
 
   describe('#render', () => {
@@ -22,11 +23,11 @@ Everyone on the team should complete this exercise as soon as they have access t
   });
 
 ```
-5. Run  
+6. Run  
 ```./go pre-commit```
 This will run the pre-commit checks - something should fail.
-6. Fix the failing test by adding your name and your pairs name to the team page in ```client/src/pages/teamPage/teamPage.hbs```
-7. Run the tests again ```./go test``` – everything should pass.
+7. Fix the failing test by adding your name and your pairs name to the team page in ```client/src/pages/teamPage/teamPage.hbs```
+8. Run the tests again ```./go test``` – everything should pass.
 
 ## Before you push
 
