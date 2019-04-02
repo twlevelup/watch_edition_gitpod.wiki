@@ -31,11 +31,13 @@ This will run the pre-commit checks - something should fail.
 ## Before you push
 
 1. Check the CI build (see below), do not pull unless it's green!
-2. Run ```git pull --rebase```
-3. Fix any merge conflicts
-4. Run
+2. Stash your  work before you pull down new changes ```git stash```
+3. Run ```git pull --rebase```
+4. Fix any merge conflicts
+5. Put your changes back ```git stash pop```
+6. Run
 ```./go pre-commit```
-5. Repeat steps 2-5 until all tests have passed and all conflicts have been resolved
+7. Repeat steps 2-5 until all tests have passed and all conflicts have been resolved
 
 ## Push your code 
 
@@ -51,6 +53,22 @@ e.g.
 9. Git pull to get the latest changes ```git pull --rebase```
 10. ```./go pre-commit```
 11. Push your changes ```git push origin master```
+
+If you see a 403 error when you push, try this work around 
+![Alt Text](403.png)
+
+Click on the icon on the top right corner and navigate to `Open Access Control`
+![Alt Text](access_button.png)
+
+Allow Gitpod to write to your public repos. This is needed because Gitpod needs to talk to 
+Github to commit your code to the shared repo. If you ever want to use Gitpod on your own private repo
+you will then need to also allow write access to private repos. This isn't needed for LevelUp though
+![Alt Text](auth_access.png)
+
+
+
+
+
 
 ## Check the build status
 
