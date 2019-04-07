@@ -3,10 +3,9 @@ Everyone on the team should complete this exercise as soon as they have access t
 ## Instructions
 
 1. Check you have access to the repo via gitpod: [Setup Instructions](https://github.com/twlevelup/watch_edition_gitpod/wiki/Development-Environment-Setup)
-2. Stash your work before you pull down new changes git stash
-3. Git pull to get the latest code ```git pull --rebase```read [this](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) if you're not sure what ```--rebase``` does
-4. In the `/client/src/js/pages/teamPage` folder, there will be a file called `teamPage.spec.js`.
-5. Add a test that checks for your name in the describe template tests. (The code should look similar to this)
+2. Git pull to get the latest code ```git pull --rebase --autostash``` (read [this](https://git-scm.com/book/en/v2/Git-Branching-Rebasing) if you're not sure what ```--rebase``` does) 
+3. In the `/client/src/js/pages/teamPage` folder, there will be a file called `teamPage.spec.js`.
+4. Add a test that checks for your name in the describe template tests. (The code should look similar to this)
 ```javascript
 
   describe('#render', () => {
@@ -23,27 +22,25 @@ Everyone on the team should complete this exercise as soon as they have access t
   });
 
 ```
-6. Run  
+5. Run  
 ```./go pre-commit```
 This will run the pre-commit checks - something should fail.
-7. Fix the failing test by adding your name and your pairs name to the team page in ```client/src/pages/teamPage/teamPage.hbs```
-8. Run the tests again ```./go test``` – everything should pass.
+6. Fix the failing test by adding your name and your pairs name to the team page in ```client/src/pages/teamPage/teamPage.hbs```
+7. Run the tests again ```./go test``` – everything should pass.
 
 ## Before you push
 
 1. Check the CI build (see below), do not pull unless it's green!
-2. Stash your  work before you pull down new changes ```git stash```
-3. Run ```git pull --rebase```
-4. Fix any merge conflicts
-5. Put your changes back ```git stash pop```
-6. Run
+2. Run ```git pull --rebase --autostash```
+3. Fix any merge conflicts
+4. Run
 ```./go pre-commit```
-7. Repeat steps 2-5 until all tests have passed and all conflicts have been resolved
+5. Repeat steps 2-5 until all tests have passed and all conflicts have been resolved
 
 ## Push your code 
 
-7. Run ```git add -p``` to add your changes. 
-8. Run ```git commit -m "[COMMIT MESSAGE]``` your commit message in the following format 
+6. Run ```git add -p``` to add your changes. 
+7. Run ```git commit -m "[COMMIT MESSAGE]``` your commit message in the following format 
 
 - ```git commit -m "[name 1/name 2][#0] {verb here} {what your commit does here}" ```
 
@@ -51,9 +48,9 @@ e.g.
 
 - ```    git commit -m "[Bruce/Sheila][#0] Add names Bruce and Sheila to team page"```
 
-9. Git pull to get the latest changes ```git pull --rebase```
-10. ```./go pre-commit```
-11. Push your changes ```git push origin master```
+8. Git pull to get the latest changes ```git pull --rebase```
+9. ```./go pre-commit```
+10. Push your changes ```git push origin master```
 
 If you see a 403 error when you push, try this work around 
 ![Alt Text](403.png)
