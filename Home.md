@@ -8,6 +8,7 @@ Here's how to get started:
 
 
 Once you've completed the above, have a read of the following:
+* [What goes where?](./MVC)
 * [Styling your page](./Styling)
 * [Using buttons](./Using-Buttons)
 * [Using StorageHub](./Using-StorageHub)
