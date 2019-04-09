@@ -13,10 +13,12 @@ The Model-View-Controller (MVC) is an architectural pattern that separates an ap
 
 
 In the context of LevelUp:
-| MVC           | LevelUp equivalent       | Example path       |
-| ------------- | ------------- |------------- |
-| Model | Javascript files | `client/src/js/pages/{PAGE NAME}Page/{FILE NAME}.js`  |
-| View  | Handlebar files | `client/src/js/pages/{PAGE NAME}Page/{FILE NAME}.hbs`  |
-| Controller  | Routes file | `client/src/js/routes.js` |
+
+| MVC           | LevelUp equivalent | Example path                                          |
+| ------------- | -------------------|------------------------------------------------------ |
+| Model         | Javascript files   | `client/src/js/pages/{PAGE NAME}Page/{FILE NAME}.js`  |
+| View          | Handlebar files    | `client/src/js/pages/{PAGE NAME}Page/{FILE NAME}.hbs` |
+| Controller    | Routes file        | `client/src/js/routes.js`                             |
+
 
 You can also use StorageHub to hold additional data - please refer [here](https://github.com/twlevelup/watch_edition_gitpod/wiki/Using-StorageHub) for a tutorial on home to use StorageHub.
